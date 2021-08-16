@@ -1,4 +1,4 @@
-- [Home](Home.md)
-- [Features](Features.md)
-- [Requirements](Requirements.md)
-- [Installation](Installation.md)
+- [Home](https://github.com/lasersPew/diohub/wiki)
+- [Features](https://github.com/lasersPew/diohub/wiki/Features)
+- [Requirements](https://github.com/lasersPew/diohub/wiki/Requirements)
+- [Installation](https://github.com/lasersPew/diohub/wiki/Installation)
