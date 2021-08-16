@@ -6,3 +6,4 @@
 - [Android Studio]()
 - [Flutter](https://flutter.dev/docs/get-started/install)
 - [Existing GitHub OAuth application.](https://docs.github.com/en/developers/apps/building-oauth-apps/creating-an-oauth-app)
+  - Set the `Authorization callback URL` to `auth.felix.diohub://login-callback`.
