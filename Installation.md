@@ -8,7 +8,7 @@ or
 
 
 # Build from source:
-- Check reauirements first on [Requirements.md](Requirements.md)
+- Check reauirements first on [Requirements.md](https://github.com/lasersPew/diohub/wiki/Requirements)
 - Create a file under `lib\app` named `keys.dart` with the following content:
     ```dart
   class PrivateKeys {
