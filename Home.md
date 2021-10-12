@@ -1,5 +1,5 @@
 <h1 align="center">
-  <a href="https://github.com/lasersPew/diohub"><img src="https://github.com/lasersPew/diohub/raw/internal/diohub.png" ></a>
+  <a href="https://github.com/NamanShergill/diohub"><img src="https://github.com/NamanShergill/diohub/raw/internal/diohub.png" ></a>
   <br>
   DioHub
 </h1>
@@ -14,10 +14,10 @@ It is under active development and aims to implement all the available features 
 ---
 
 
-* [Home](https://github.com/lasersPew/diohub/wiki)
-* [Features](https://github.com/lasersPew/diohub/wiki/Features)
-* [Installation](https://github.com/lasersPew/diohub/wiki/Installation)
-  - [APK Installation](https://github.com/lasersPew/diohub/wiki/Installation#installation)
-  - [Build from source](https://github.com/lasersPew/diohub/wiki/Installation#build-from-source)
-  - [Installation/Build Requirements](https://github.com/lasersPew/diohub/wiki/Installation#requirements)
+* [Home](https://github.com/NamanShergill/diohub/wiki)
+* [Features](https://github.com/NamanShergill/diohub/wiki/Features)
+* [Installation](https://github.com/NamanShergill/diohub/wiki/Installation)
+  - [APK Installation](https://github.com/NamanShergill/diohub/wiki/Installation#installation)
+  - [Build from source](https://github.com/NamanShergill/diohub/wiki/Installation#build-from-source)
+  - [Installation/Build Requirements](https://github.com/NamanShergill/diohub/wiki/Installation#requirements)
 * [Roadmap](https://github.com/NamanShergill/diohub/issues/41)
