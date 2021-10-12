@@ -16,5 +16,8 @@ It is under active development and aims to implement all the available features 
 
 * [Home](https://github.com/lasersPew/diohub/wiki)
 * [Features](https://github.com/lasersPew/diohub/wiki/Features)
-* [Requirements](https://github.com/lasersPew/diohub/wiki/Requirements)
 * [Installation](https://github.com/lasersPew/diohub/wiki/Installation)
+  - [APK Installation](https://github.com/lasersPew/diohub/wiki/Installation#installation)
+  - [Build from source](https://github.com/lasersPew/diohub/wiki/Installation#build-from-source)
+  - [Installation/Build Requirements](https://github.com/lasersPew/diohub/wiki/Installation#requirements)
+* [Roadmap](https://github.com/NamanShergill/diohub/issues/41)
