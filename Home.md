@@ -1,10 +1,10 @@
-<h1 align="center">
+<p align="center"><b>
   <a href="https://github.com/NamanShergill/diohub"><img src="https://raw.githubusercontent.com/lasersPew/diohub/internal/diohub.png" ></a>
   <br>
   DioHub Wiki
-</h1>
+</b></p>
 
-### Table of Contents:
+<p align="center">Table of Contents:<p>
 
 * [Home](https://github.com/NamanShergill/diohub/wiki)
 * [Features](https://github.com/NamanShergill/diohub/wiki/Features)
