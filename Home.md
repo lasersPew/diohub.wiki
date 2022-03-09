@@ -1,18 +1,10 @@
 <h1 align="center">
-  <a href="https://github.com/NamanShergill/diohub"><img src="https://github.com/NamanShergill/diohub/raw/internal/diohub.png" ></a>
+  <a href="https://github.com/NamanShergill/diohub"><img src="https://raw.githubusercontent.com/lasersPew/diohub/internal/diohub.png" ></a>
   <br>
-  DioHub
+  DioHub Wiki
 </h1>
-<h4 align="center">GitHub Client for Android.</h2>
 
-## Summary
-
-DioHub is an open-source unofficial GitHub mobile client, that aims to deliver the ultimate GitHub experience on mobile devices.
-
-It is under active development and aims to implement all the available features on the GitHub website, and much more.
-
----
-
+### Table of Contents:
 
 * [Home](https://github.com/NamanShergill/diohub/wiki)
 * [Features](https://github.com/NamanShergill/diohub/wiki/Features)
