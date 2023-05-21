@@ -1,5 +1,5 @@
 <p align="center"><b>
-  <a href="https://github.com/NamanShergill/diohub"><img src="https://raw.githubusercontent.com/lasersPew/diohub/internal/diohub.png" ></a>
+  <a href="https://github.com/NamanShergill/diohub"><img src="https://raw.githubusercontent.com/lasersPew/diohub/internal/assets/logo.png" ></a>
   <br>
   DioHub Wiki
 </b></p>
